@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hospital Website</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+        <!-- Navbar -->
+        <nav>
+            <div class="nav-container">
+                <div class="logo">CITY HOSPITAL</div>
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <div class="nav-links active" id="navLinks">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#doctors">Doctors</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+
+        <!-- Home -->
+        <header id="home">
+            <div class="slider">
+                <div class="slide active" style="background-image: url('/public/images/hospital4.jpeg');"></div>
+                <div class="slide" style="background-image: url('public/images/hospital5.jpg');"></div>
+                <div class="slide" style="background-image: url('/public/images/hospital6.webp');"></div>
+                <div class="welcome-text">
+                        <h1>WELCOME TO OUR HOSPITAL</h1>
+                        <p class="welcome">YOUR HEALTH, OUR PRIORITY</p>
+                </div>
+            </div>
+        </header>
+
+
+
+        <!-- About -->
+        <section id="about">
+            <h2>ABOUT US</h2>
+            <p>We are a leading healthcare provider offering world-class 
+                facilities and compassionate care to patients across 
+                the region. At City Hospital, we are committed to delivering 
+                exceptional healthcare services with compassion, integrity, 
+                and a personal touch. Our team of experienced doctors, nurses, 
+                and staff work tirelessly to ensure every patient receives the 
+                best possible care. We combine advanced medical technology with 
+                a warm and healing environment, making your health and well-being 
+                our top priority. From routine check-ups to specialized 
+                treatments, we are here to support you at every stage of 
+                your journey. More than just a hospital, we are a community 
+                dedicated to building trust, promoting wellness, and delivering care 
+                that truly makes a difference.
+            </p>
+
+        </section>
+
+        <!-- Services -->
+        <section id="services">
+            <div class="overlay"></div>
+            <div class="content">
+                <h2>OUR SERVICES</h2>
+                <div class="services">
+                    <div class="card">
+                        <h3>Emergency Care</h3>
+                        <p>24/7 emergency care with highly skilled doctors and nurses.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Cardiology</h3>
+                        <p>Expert care and advanced technology for heart health.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Pediatrics</h3>
+                        <p>Comprehensive care for children of all ages.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Doctors -->
+        <section id="doctors">
+            <h2>OUR DOCTORS</h2>
+            <div class="doctors">
+                <div class="card">
+                    <img src="/public/images/doc1.jpg" alt="Dr. John Smith">
+                    <h3>Dr. John Smith</h3>
+                    <p>Cardiologist</p>
+                </div>
+                <div class="card">
+                    <img src="/public/images/doc4.jpg" alt="Dr. Sarah Johnson">
+                    <h3>Dr. Sarah Johnson</h3>
+                    <p>Pediatrician</p>
+                </div>
+                <div class="card">
+                    <img src="/public/images/doc3.jpg" alt="Dr. Emily Davis">
+                    <h3>Dr. Emily Davis</h3>
+                    <p>Neurologist</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="parallax"></section>
+
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>CONTACT US</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Hospital. All Rights Reserved.</p>
+        </footer>
+
+        <script src="index.js"></script>
+
+    </body>
+</html>
+
