@@ -162,7 +162,7 @@ p {
 
 #services {
   position: relative;
-  background: url('images/hospital7.jpg') no-repeat center center/cover;
+  background: url('public/images/hospital7.jpg') no-repeat center center/cover;
   min-height: 80vh; 
   align-items: center;
   justify-content: center;
@@ -234,7 +234,7 @@ p {
 }
 
 .parallax {
-  background-image: url('images/parallax.jpg'); 
+  background-image: url('public/images/parallax.jpg'); 
   background-attachment: fixed; 
   background-position: center;
   background-repeat: no-repeat;
